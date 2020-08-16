@@ -4,4 +4,10 @@ Are you tired of eating junk food? Don't know what to cook for dinner? With more
 
 
 **Functionality**
-* user should be able to 
+* Use external API to help search for food recipes
+* Use CSS to display food in a card form with picture
+* Also able to list nutrient information 
+
+**Technology** 
+* CSS/HTML
+* JavaScript
